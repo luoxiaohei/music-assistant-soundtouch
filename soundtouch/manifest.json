@@ -1,0 +1,12 @@
+{
+  "type": "player",
+  "domain": "soundtouch",
+  "name": "Bose SoundTouch",
+  "description": "Stream music to Bose SoundTouch speakers via their native API.",
+  "codeowners": ["@luoxiaohei"],
+  "requirements": [],
+  "documentation": "https://github.com/luoxiaohei/music-assistant-soundtouch",
+  "mdns_discovery": ["_soundtouch._tcp.local."],
+  "multi_instance": false,
+  "builtin": false
+}
